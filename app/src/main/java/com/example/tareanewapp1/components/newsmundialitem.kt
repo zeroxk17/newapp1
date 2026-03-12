@@ -28,7 +28,7 @@ fun NewsMundialItem(noticia: NoticiasM) {
             .fillMaxWidth()
             .clip(RoundedCornerShape(20.dp))
     ) {
-
+//para imagenes async se debe agregar la libreria de forma manual
         AsyncImage(
             model = noticia.image,
             contentDescription = noticia.title,
